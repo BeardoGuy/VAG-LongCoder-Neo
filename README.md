@@ -33,6 +33,3 @@ Tested on Windows 11 x64, will not work on Windows 7.
   * Rename the included "LCode.exe" file to "Lcode.exe.bak"  
   * Rename the "LongCoder.exe" to "LCode.exe" and it should work seamlessly with VCDS. 
   
-  
-  Please consider donating to support the development:  
-BTC address: bc1qzn9tzpkk9fryh5srhgxhghxy2d7ql9usz23p9e
